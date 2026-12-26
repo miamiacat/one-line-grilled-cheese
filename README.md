@@ -1,5 +1,9 @@
 # One-Line Recipe for the Perfect Grilled Cheese Sandwich
 
+[![make.fun](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
+[![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/miamiacat/one-line-grilled-cheese/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
+[![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/miamiacat/one-line-grilled-cheese/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
+
 A deterministic Python entry for the make.fun **"One-Line Recipe for the Perfect Grilled Cheese Sandwich"** bounty. Using only the Python standard library and zero network access, `main.py` validates and writes a single cookable, 199-character ASCII recipe sentence (with no trailing newline) to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
 
 ## The Line (199 characters)
